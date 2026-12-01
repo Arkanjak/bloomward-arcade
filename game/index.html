@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BLOOMWARD — defend the bloom</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070b18; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+  h1 { color: #ffd75e; font-size: 22px; letter-spacing: 4px; margin: 12px 0 2px; }
+  p.sub { color: #9fd8ff; font-size: 13px; margin: 0 0 8px; }
+  canvas { background: #0a1128; border: 2px solid #2b3a6b; border-radius: 6px; }
+  p.help { color: #c9d4f2; font-size: 13px; margin: 8px 0 14px; text-align: center; line-height: 1.5; }
+  b.key { color: #ffd75e; }
+</style>
+</head>
+<body>
+<h1>BLOOMWARD</h1>
+<p class="sub">Pilot the seed-drone. Pop the void mites. Keep the Bloom Core alive.</p>
+<canvas id="game" width="960" height="640"></canvas>
+<p class="help">
+  Move: <b class="key">mouse</b> or <b class="key">WASD / arrows</b> &nbsp;·&nbsp;
+  Fire: <b class="key">click / Space</b> &nbsp;·&nbsp;
+  Dash: <b class="key">Shift</b> &nbsp;·&nbsp;
+  Pause: <b class="key">P</b> &nbsp;·&nbsp; Restart: <b class="key">R</b><br>
+  Close-range pops pay double. Catch pollen to grow your multiplier — one hit resets it.
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
